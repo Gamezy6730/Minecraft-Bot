@@ -1,0 +1,15 @@
+{
+  "name": "minecraft-afk-bot",
+  "version": "1.4.0",
+  "description": "Bot AFK Minecraft (mineflayer): multi akun, auto reconnect, join command, auto attack, log pesan server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "mineflayer": "^4.37.1"
+  }
+}

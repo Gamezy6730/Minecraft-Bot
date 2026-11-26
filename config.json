@@ -1,0 +1,114 @@
+{
+  "host": "localhost",
+  "port": 25565,
+  "version": false,
+  "auth": "offline",
+  "reconnectDelay": 7000,
+  "connectGap": 5000,
+  "timezone": "Asia/Jakarta",
+  "logToFile": true,
+  "logActionBar": false,
+  "dedupeChat": true,
+  "antiAfk": {
+    "enabled": false,
+    "interval": 30000
+  },
+  "combat": {
+    "enabled": true,
+    "startDelay": 3000,
+    "detectRange": 16,
+    "maxDistance": 18,
+    "returnRadius": 1.5,
+    "keepDistance": 2,
+    "attackRange": "auto",
+    "maxSafeDrop": 2,
+    "lineOfSight": true,
+    "autoEquip": true,
+    "targets": {
+      "include": [],
+      "exclude": []
+    },
+    "avoid": [
+      "creeper",
+      "warden",
+      "ender_dragon",
+      "wither"
+    ],
+    "delay": {
+      "mode": "auto",
+      "manual": 625,
+      "margin": 40,
+      "min": 100,
+      "max": 3000,
+      "attribute": "attack_speed"
+    },
+    "autoEat": {
+      "enabled": true,
+      "below": 14
+    },
+    "lowHealth": {
+      "flee": 8,
+      "resume": 14
+    },
+    "log": true
+  },
+  "accounts": [
+    {
+      "enabled": true,
+      "username": "AFKBot1",
+      "joinDelay": 2000,
+      "commandDelay": 1500,
+      "joinCommands": [
+        "/login GANTI_PASSWORD",
+        {
+          "wait": 3000
+        },
+        "/home afk",
+        "Halo, bot AFK aktif!"
+      ]
+    },
+    {
+      "enabled": false,
+      "username": "AFKBot2",
+      "joinDelay": 3000,
+      "commandDelay": 2000,
+      "joinCommands": [
+        "/login GANTI_PASSWORD",
+        {
+          "wait": 3000
+        },
+        "/warp afk"
+      ],
+      "combat": {
+        "delay": {
+          "mode": "manual",
+          "manual": 500
+        }
+      }
+    },
+    {
+      "enabled": false,
+      "username": "AFKBot3",
+      "joinDelay": 1000,
+      "commandDelay": 1000,
+      "joinCommands": [
+        "/login GANTI_PASSWORD",
+        "/spawn"
+      ]
+    },
+    {
+      "enabled": false,
+      "username": "AFKBot4",
+      "joinDelay": 5000,
+      "commandDelay": 3000,
+      "joinCommands": [
+        "/login GANTI_PASSWORD",
+        {
+          "wait": 2000
+        },
+        "/home afk",
+        "/afk"
+      ]
+    }
+  ]
+}
